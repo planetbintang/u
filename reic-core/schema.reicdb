@@ -1,0 +1,12 @@
+{
+  "format": "REICDB/1",
+  "node": "u",
+  "central_registry": "https://planetbintang.github.io/.L/reic-binary-core/registry.reicdb",
+  "records": [
+    {
+      "id": "node-u",
+      "type": "repository-node",
+      "status": "registered-on-file"
+    }
+  ]
+}
